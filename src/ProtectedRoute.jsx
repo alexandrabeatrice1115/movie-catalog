@@ -1,10 +1,9 @@
 import { Navigate } from "react-router-dom";
 
 export default function ProtectedRoute({ children }) {
-  const isAuthenticated = localStorage.getItem("user");
+  const isAuthenticated = localStorage.getItem("isLoggedIn");
 
   if (!isAuthenticated) {
-    alert("Kamu harus login dulu untuk mengakses halaman ini!");
     return <Navigate to="/login" replace />;
   }
 
