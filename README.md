@@ -1,16 +1,36 @@
-# React + Vite
+# BebseMovie 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi katalog film interaktif yang menampilkan film-film populer dari seluruh dunia, dilengkapi fitur pencarian, detail film, trailer, dan watchlist pribadi.
 
-Currently, two official plugins are available:
+## Fitur
+- Lihat daftar film populer
+- Cari film secara real-time
+- Lihat detail film, sinopsis, dan trailer
+- Simpan film ke Watchlist (perlu login)
+- Autentikasi: Register, Login, Logout
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React + Vite
+- React Router DOM
+- TMDB API
+- Tailwind CSS
+- Vercel (deployment)
 
-## React Compiler
+## Link Deploy
+https://movie-catalog-nu-tan.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Cara Menjalankan Lokal
 
-## Expanding the ESLint configuration
+1. Clone repository ini
+2. Install dependencies:
+   npm install
+3. Buat file .env dan isi sesuai .env.example
+4. Jalankan project:
+   npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Environment Variables
+
+Buat file `.env` di root project:
+VITE_TMDB_API_KEY=your_api_key_here
+VITE_TMDB_BASE_URL=https://api.themoviedb.org/3
+VITE_TMDB_IMAGE_URL=https://image.tmdb.org/t/p/w500
